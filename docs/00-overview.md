@@ -1,0 +1,39 @@
+# Web ôn luyện THTT
+
+Mục tiêu: biến các bộ câu hỏi có sẵn trong `Cauhoi/` thành web ôn cá nhân, gồm luyện tập có giải thích ngay và thi thử chấm cuối bài. Giao diện tiếng Việt, dùng được trên điện thoại; lưu tiến độ và bài đang làm trên trình duyệt.
+
+## Thiết kế
+
+- Vite, JavaScript thuần và CSS; không cần tài khoản hay máy chủ dữ liệu.
+- `scripts/build_questions.py` chuyển Markdown nguồn thành dữ liệu có cấu trúc, kiểm tra đủ bốn lựa chọn, đối chiếu bảng đáp án với lời giải và giữ dữ liệu chung theo khoảng câu.
+- `src/quiz.js` xử lý lọc câu, trộn câu, chấm điểm; `src/main.js` điều phối giao diện và lưu trữ.
+- Markdown được làm sạch bằng DOMPurify, công thức hiển thị bằng KaTeX. Các gói được đóng cùng bản build.
+- `localStorage` lưu lịch sử, kết quả từng câu, câu đánh dấu và phiên đang làm. Đồng hồ thi dùng thời điểm kết thúc tuyệt đối để tải lại trang vẫn đúng giờ.
+
+## Luồng sử dụng
+
+Chọn chương, phần kiến thức, số câu và chế độ; bắt đầu làm bài. Luyện tập kiểm tra từng câu rồi đọc lời giải. Thi thử cho sửa lựa chọn đến khi nộp bài hoặc hết giờ. Kết quả cho phép xem lại toàn bộ, lọc câu sai và luyện lại.
+
+## Công việc và tiêu chí hoàn tất
+
+1. P0: Chuyển đổi và kiểm tra toàn bộ dữ liệu nguồn.
+2. P0: Danh sách chương và bộ lọc, luyện tập, thi thử có đồng hồ.
+3. P0: Chấm điểm, xem lời giải, lưu/tiếp tục phiên.
+4. P1: Đánh dấu, ôn câu sai, lịch sử và tiến độ theo chương.
+5. P0: Kiểm tra build, kiểm thử dữ liệu và chạy trình duyệt ở kích thước máy tính/điện thoại.
+
+Phạm vi triển khai: mã nguồn chạy tại dự án hiện tại. Người dùng có thể xuất bản thư mục `dist/` lên hosting tĩnh sau này. Không tự sinh thêm câu hỏi hoặc thay đổi nội dung học thuật gốc.
+
+## Kết quả triển khai
+
+Đã hoàn thành các mục P0 và P1. Phiên bản đầu đọc 13 chương với 513 câu. Câu hỏi tham chiếu câu trước được kèm đề bài liên quan để vẫn đủ dữ liệu khi trộn câu.
+
+Kiểm chứng: bộ chuyển đổi đối chiếu bảng đáp án với lời giải; các kiểm thử logic bao phủ lọc/trộn câu, chấm điểm, dữ liệu chung, câu tham chiếu và đồng hồ. Kiểm thử Chrome kiểm tra luyện tập, thi thử, sửa lựa chọn, lưu/tiếp tục sau tải lại, đánh dấu, ôn lại, tự nộp, công thức và bảng số liệu. Đã kiểm tra bố cục ở chiều rộng 320, 390, 768, 1024 và 1440 px.
+
+Chạy kiểm thử trình duyệt khi dev server đang mở và máy đã có Python Playwright cùng Google Chrome:
+
+```bash
+python3 tests/browser_check.py
+```
+
+Ảnh kiểm tra được ghi vào `test-results/`, được bỏ qua bởi Git.

@@ -48,4 +48,4 @@ Bản sửa điện thoại đã kiểm tra tại máy; chưa triển khai vì b
 
 ## Nhận diện
 
-Logo và favicon dùng chữ G trên nền xanh, thay cho chữ t. Bản cập nhật logo đã kiểm tra tại máy; trạng thái triển khai vẫn chờ cho phép push như ghi ở trên.
+Logo và favicon dùng đúng ảnh gốc do người dùng cung cấp tại `public/image.png`. Logo được hiển thị đầy đủ bằng `object-fit: contain`, kích thước 48–60 px theo màn hình; đường dẫn ảnh theo base URL để chạy được ở `/thtt/`. Build và Chrome đã xác nhận tải logo/favicon, chuyển chương và bố cục ở 320, 390, 768, 1440 px. Bản cập nhật đã kiểm tra tại máy; trạng thái triển khai vẫn chờ cho phép push như ghi ở trên.

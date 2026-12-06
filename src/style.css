@@ -89,16 +89,12 @@ button {
   padding-left: 9px;
 }
 .brand-mark {
-  height: 44px;
-  width: 44px;
-  border: 1px solid #739281;
-  border-radius: 13px;
-  color: var(--lime);
-  font-family: Georgia, serif;
-  font-size: 42px;
-  text-align: center;
-  line-height: 37px;
-  font-style: italic;
+  display: block;
+  height: 60px;
+  width: 60px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  object-fit: contain;
 }
 .brand-sub {
   display: block;
@@ -1638,10 +1634,8 @@ dialog > p {
     gap: 10px;
   }
   .brand-mark {
-    height: 38px;
-    width: 38px;
-    font-size: 37px;
-    line-height: 31px;
+    height: 52px;
+    width: 52px;
   }
   .brand-sub {
     font-size: 8px;
@@ -1759,10 +1753,8 @@ dialog > p {
     letter-spacing: 1.8px;
   }
   .brand-mark {
-    width: 35px;
-    height: 35px;
-    font-size: 34px;
-    line-height: 29px;
+    width: 48px;
+    height: 48px;
   }
   .nav-caption,
   .sidebar-note,

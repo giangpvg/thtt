@@ -26,6 +26,8 @@ Phạm vi triển khai: mã nguồn tại repo `giangpvg/thtt`, nhánh `main`. W
 
 ## Kết quả triển khai
 
+Web đã xuất bản tại **https://giangpvg.me/thtt/** bằng GitHub Pages; địa chỉ `https://giangpvg.github.io/thtt/` chuyển hướng theo tên miền riêng của tài khoản. Đã kiểm tra trực tiếp bản production bằng Chrome: 13 chương/513 câu, bố cục điện thoại, chọn đáp án, lời giải, lưu/tiếp tục sau tải lại và tài nguyên; không có lỗi JavaScript.
+
 Đã hoàn thành các mục P0 và P1. Phiên bản đầu đọc 13 chương với 513 câu. Câu hỏi tham chiếu câu trước được kèm đề bài liên quan để vẫn đủ dữ liệu khi trộn câu.
 
 Kiểm chứng: bộ chuyển đổi đối chiếu bảng đáp án với lời giải; các kiểm thử logic bao phủ lọc/trộn câu, chấm điểm, dữ liệu chung, câu tham chiếu và đồng hồ. Kiểm thử Chrome kiểm tra luyện tập, thi thử, sửa lựa chọn, lưu/tiếp tục sau tải lại, đánh dấu, ôn lại, tự nộp, công thức và bảng số liệu. Đã kiểm tra bố cục ở chiều rộng 320, 390, 768, 1024 và 1440 px.

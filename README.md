@@ -2,7 +2,9 @@
 
 Web ôn luyện cá nhân từ các bộ câu hỏi trong `Cauhoi/`.
 
-Mở web ôn tập: **https://giangpvg.github.io/thtt/**.
+Mở web ôn tập: **https://giangpvg.me/thtt/**.
+
+Địa chỉ GitHub Pages `https://giangpvg.github.io/thtt/` chuyển hướng sang tên miền riêng `giangpvg.me` đang được tài khoản sử dụng. Dùng link HTTPS ở trên để vào học trực tiếp.
 
 ## Chạy trên máy
 

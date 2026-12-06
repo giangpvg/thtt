@@ -15,7 +15,7 @@ Mở địa chỉ được Vite in ra, thường là `http://localhost:5173`. Đ
 
 ## Tính năng
 
-- Ôn luyện: kiểm tra từng câu và xem giải thích chi tiết ngay.
+- Ôn luyện: chọn đáp án là hiện đáp án đúng và giải thích chi tiết ngay.
 - Thi thử: chọn thời gian, sửa đáp án trước khi nộp, tự chấm khi hết giờ.
 - Chọn chương, phần lý thuyết/bài tập, số câu và trộn thứ tự câu hỏi.
 - Giữ bảng số liệu, dữ liệu dùng chung và hiển thị công thức toán.

@@ -39,8 +39,14 @@ with sync_playwright() as p:
     configure('practice')
     expect(page.locator('.explanation')).to_have_count(0)
     page.locator('[data-action="answer"][data-answer="0"]').click()
-    expect(page.locator('.explanation')).to_have_count(0)
-    page.locator('[data-action="check"]').click()
+    expect(page.locator('.explanation')).to_have_count(1)
+    expect(page.locator('[data-action="check"]')).to_have_count(0)
+    expect(page.locator('.option.correct')).to_have_count(1)
+    expect(page.locator('.option.incorrect')).to_have_count(1)
+    expect(page.locator('.option:not([disabled])')).to_have_count(0)
+    assert stored()['session']['checked']['01-1'] is True
+    page.reload(); page.wait_for_load_state('networkidle')
+    page.get_by_role('button', name='Tiếp tục làm bài', exact=True).click()
     expect(page.locator('.explanation')).to_have_count(1)
     assert stored()['progress']['01-1']['correct'] is False
     page.locator('[data-action="bookmark"]').click()

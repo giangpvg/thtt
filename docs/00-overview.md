@@ -45,3 +45,7 @@ python3 tests/browser_check.py
 Ở màn hình rộng tối đa 680 px, nhãn A/B/C/D và dấu đúng/sai nằm ở hàng riêng; nội dung đáp án dùng toàn bộ hàng bên dưới với cỡ chữ 16 px. Mã nội dòng được giữ thành cụm khi đủ chỗ, cụm dài vẫn có thể xuống dòng. Đã kiểm tra câu 16 chương 01 ở chiều rộng 320, 360, 390 và 430 px, trước/sau chấm; giao diện máy tính giữ bố cục cũ.
 
 Bản sửa điện thoại đã kiểm tra tại máy; chưa triển khai vì bước push lên GitHub bị xét duyệt tự động chặn, cần người dùng cho phép đẩy repo và kích hoạt workflow.
+
+## Nhận diện
+
+Logo và favicon dùng chữ G trên nền xanh, thay cho chữ t. Bản cập nhật logo đã kiểm tra tại máy; trạng thái triển khai vẫn chờ cho phép push như ghi ở trên.

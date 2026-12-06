@@ -22,7 +22,7 @@ Bấm thẻ chương để vào ôn ngay toàn bộ câu của chương, gồm c
 4. P1: Đánh dấu, ôn câu sai, lịch sử và tiến độ theo chương.
 5. P0: Kiểm tra build, kiểm thử dữ liệu và chạy trình duyệt ở kích thước máy tính/điện thoại.
 
-Phạm vi triển khai: mã nguồn chạy tại dự án hiện tại. Người dùng có thể xuất bản thư mục `dist/` lên hosting tĩnh sau này. Không tự sinh thêm câu hỏi hoặc thay đổi nội dung học thuật gốc.
+Phạm vi triển khai: mã nguồn tại repo `giangpvg/thtt`, nhánh `main`. Workflow `.github/workflows/deploy-pages.yml` kiểm thử, build với đường dẫn Pages của repo và xuất bản riêng `dist/` lên GitHub Pages khi push. Nguồn Pages là GitHub Actions. Không tự sinh thêm câu hỏi hoặc thay đổi nội dung học thuật gốc.
 
 ## Kết quả triển khai
 

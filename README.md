@@ -2,6 +2,8 @@
 
 Web ôn luyện cá nhân từ các bộ câu hỏi trong `Cauhoi/`.
 
+Mở web ôn tập: **https://giangpvg.github.io/thtt/**.
+
 ## Chạy trên máy
 
 Cần Node.js 20.19+ hoặc 22.12+ và Python 3.
@@ -41,5 +43,18 @@ npm run preview
 ```
 
 Có thể đưa thư mục `dist/` lên hosting tĩnh. Ứng dụng không cần backend. Font trực tuyến có font dự phòng; thư viện toán và Markdown được đóng gói cùng bản build.
+
+## GitHub Pages
+
+Workflow `.github/workflows/deploy-pages.yml` tự kiểm thử, build và xuất bản web khi push lên nhánh `main`. GitHub Pages của repo dùng nguồn **GitHub Actions**. Chỉ nội dung `dist/` được đưa lên website; đường dẫn tài nguyên được tạo theo đường dẫn Pages của repo.
+
+Để cập nhật web, sửa câu hỏi hoặc mã nguồn, commit rồi push lên `main`. Theo dõi tiến trình trong tab **Actions** của repo. Có thể chạy lại bằng **Run workflow**. Kiểm tra bản build có cùng đường dẫn với web:
+
+```bash
+npm run build -- --base=/thtt/
+npm run preview -- --base=/thtt/
+```
+
+Mở `http://localhost:4173/thtt/`. Tiến độ trên web được lưu riêng với tiến độ ở localhost vì khác địa chỉ website.
 
 Chi tiết thiết kế: `docs/00-overview.md`.

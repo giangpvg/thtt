@@ -171,7 +171,7 @@ function chapterCards() {
           const done = b.questions.filter((q) => store.progress[q.id]).length;
           const theory = b.questions.filter((q) => q.section === 1).length;
           const title = b.id === "01" ? "Tổng quan & mô hình Boole" : b.title;
-          return `<button class="chapter-card" data-action="configure" data-chapter="${b.id}" data-mode="practice"><div class="chapter-top"><span class="chapter-number">CHƯƠNG ${b.id}</span><span class="chapter-icon tone-${index % 4}">${icon(["book", "target", "chart", "grid"][index % 4])}</span></div><h3>${escape(title)}</h3><p>${b.questions.length} câu hỏi <span>·</span> ${theory} lý thuyết <span>·</span> ${b.questions.length - theory} bài tập</p><div class="chapter-bottom"><div class="progress-track"><span style="width:${(done / b.questions.length) * 100}%"></span></div><span>${done ? `${done}/${b.questions.length} đã luyện` : "Chưa bắt đầu"}</span><b>Vào học</b></div></button>`;
+          return `<button class="chapter-card" data-action="start-chapter" data-chapter="${b.id}"><div class="chapter-top"><span class="chapter-number">CHƯƠNG ${b.id}</span><span class="chapter-icon tone-${index % 4}">${icon(["book", "target", "chart", "grid"][index % 4])}</span></div><h3>${escape(title)}</h3><p>${b.questions.length} câu hỏi <span>·</span> ${theory} lý thuyết <span>·</span> ${b.questions.length - theory} bài tập</p><div class="chapter-bottom"><div class="progress-track"><span style="width:${(done / b.questions.length) * 100}%"></span></div><span>${done ? `${done}/${b.questions.length} đã luyện` : "Chưa bắt đầu"}</span><b>Vào học</b></div></button>`;
         })
         .join("")
     : '<div class="empty-state"><h3>Chưa tìm thấy chương này</h3><p>Thử một từ khóa khác, chẳng hạn “Boole” hoặc “phân loại”.</p></div>';
@@ -359,6 +359,17 @@ app.addEventListener("click", (event) => {
     view = button.dataset.view;
     render();
     window.scrollTo(0, 0);
+  } else if (action === "start-chapter") {
+    const items = selectQuestions(all, {
+      chapters: [button.dataset.chapter],
+      section: "all",
+      count: "all",
+      random: true,
+    });
+    if (items.length) {
+      startSession(items, "practice");
+      window.scrollTo(0, 0);
+    }
   } else if (action === "configure")
     openConfig({
       mode: button.dataset.mode,

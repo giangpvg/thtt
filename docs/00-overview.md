@@ -12,7 +12,7 @@ Mục tiêu: biến các bộ câu hỏi có sẵn trong `Cauhoi/` thành web ô
 
 ## Luồng sử dụng
 
-Chọn chương, phần kiến thức, số câu và chế độ; bắt đầu làm bài. Luyện tập chấm ngay khi chọn đáp án và hiển thị đáp án đúng cùng lời giải, không cần nút kiểm tra. Thi thử cho sửa lựa chọn đến khi nộp bài hoặc hết giờ. Kết quả cho phép xem lại toàn bộ, lọc câu sai và luyện lại.
+Bấm thẻ chương để vào ôn ngay toàn bộ câu của chương, gồm cả hai phần, với thứ tự được trộn ngẫu nhiên; không mở bảng cấu hình. Các nút ôn luyện tổng hợp và thi thử vẫn mở bảng tùy chọn. Luyện tập chấm ngay khi chọn đáp án và hiển thị đáp án đúng cùng lời giải, không cần nút kiểm tra. Thi thử cho sửa lựa chọn đến khi nộp bài hoặc hết giờ. Kết quả cho phép xem lại toàn bộ, lọc câu sai và luyện lại.
 
 ## Công việc và tiêu chí hoàn tất
 

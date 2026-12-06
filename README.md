@@ -17,7 +17,8 @@ Mở địa chỉ được Vite in ra, thường là `http://localhost:5173`. Đ
 
 - Ôn luyện: chọn đáp án là hiện đáp án đúng và giải thích chi tiết ngay.
 - Thi thử: chọn thời gian, sửa đáp án trước khi nộp, tự chấm khi hết giờ.
-- Chọn chương, phần lý thuyết/bài tập, số câu và trộn thứ tự câu hỏi.
+- Bấm vào chương để ôn ngay toàn bộ câu hỏi, gồm lý thuyết và bài tập, với thứ tự được đảo ngẫu nhiên.
+- Nút ôn luyện tổng hợp và thi thử cho chọn chương, phần kiến thức, số câu và thời gian.
 - Giữ bảng số liệu, dữ liệu dùng chung và hiển thị công thức toán.
 - Lưu câu hỏi, đánh dấu xem lại, luyện câu sai và câu bỏ trống sau bài.
 - Lưu bài đang làm, tiến độ và 100 kết quả gần nhất trên trình duyệt.

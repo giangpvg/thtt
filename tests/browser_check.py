@@ -36,6 +36,20 @@ with sync_playwright() as p:
     def stored():
         return page.evaluate('(key) => JSON.parse(localStorage.getItem(key))', KEY)
 
+    # Chapter cards start every question immediately, with both sections shuffled.
+    page.evaluate('Math.random = () => 0')
+    for bank in banks[:2]:
+        page.locator(f'.chapter-card[data-chapter="{bank["id"]}"]').click()
+        expect(page.locator('dialog[open]')).to_have_count(0)
+        session = stored()['session']
+        original_ids = [q['id'] for q in bank['questions']]
+        assert session['mode'] == 'practice'
+        assert sorted(session['ids']) == sorted(original_ids)
+        assert session['ids'] != original_ids
+        assert {questions[qid]['section'] for qid in session['ids']} == {1, 2}
+        expect(page.locator('.badge').first).to_have_text(f'Câu 1 / {len(original_ids)}')
+        page.locator('.nav-item[data-view="home"]').click()
+
     configure('practice')
     expect(page.locator('.explanation')).to_have_count(0)
     page.locator('[data-action="answer"][data-answer="0"]').click()
